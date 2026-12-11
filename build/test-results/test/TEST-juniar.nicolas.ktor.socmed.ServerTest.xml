@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="juniar.nicolas.ktor.socmed.ServerTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-11T04:49:23.289Z" hostname="MacBook-Air-2171.local" time="0.508">
+  <properties/>
+  <testcase name="unhandled exception returns internal server error" classname="juniar.nicolas.ktor.socmed.ServerTest" time="0.316"/>
+  <testcase name="posts are persisted and support CRUD operations" classname="juniar.nicolas.ktor.socmed.ServerTest" time="0.185"/>
+  <testcase name="invalid request body returns bad request" classname="juniar.nicolas.ktor.socmed.ServerTest" time="0.004"/>
+  <system-out><![CDATA[2026-12-11 11:49:23.529 [DefaultDispatcher-worker-2 @call-context#3] INFO  io.ktor.test - No ktor.deployment.watch patterns specified, automatic reload is not active.
+2026-12-11 11:49:23.553 [DefaultDispatcher-worker-2 @call-context#3] INFO  io.ktor.test - Application started in 0.028 seconds.
+2026-12-11 11:49:23.553 [DefaultDispatcher-worker-3 @coroutine#5] INFO  io.ktor.test - Responding at http://localhost:80
+2026-12-11 11:49:23.554 [DefaultDispatcher-worker-3 @coroutine#5] INFO  io.ktor.test - Responding at https://localhost:443
+2026-12-11 11:49:23.612 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-11 11:49:23.684 [Test worker] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:socmed_test user=SA
+2026-12-11 11:49:23.686 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-11 11:49:23.713 [Test worker] INFO  org.flywaydb.core.FlywayExecutor - Environment: default
+2026-12-11 11:49:23.713 [Test worker] INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:******** (H2 2.5)
+2026-12-11 11:49:23.740 [Test worker] INFO  o.f.c.i.s.JdbcTableSchemaHistory - Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
+2026-12-11 11:49:23.741 [Test worker] INFO  o.f.core.internal.command.DbValidate - Successfully validated 1 migration (execution time 00:00.004s)
+2026-12-11 11:49:23.743 [Test worker] INFO  o.f.c.i.s.JdbcTableSchemaHistory - Creating Schema History table "PUBLIC"."flyway_schema_history" ...
+2026-12-11 11:49:23.757 [Test worker] INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": << Empty Schema >>
+2026-12-11 11:49:23.759 [Test worker] INFO  o.f.core.internal.command.DbMigrate - Migrating schema "PUBLIC" to version "1 - create posts"
+2026-12-11 11:49:23.766 [Test worker] INFO  o.f.core.internal.command.DbMigrate - Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.002s)
+2026-12-11 11:49:23.771 [DefaultDispatcher-worker-4 @call-context#15] INFO  io.ktor.test - No ktor.deployment.watch patterns specified, automatic reload is not active.
+2026-12-11 11:49:23.773 [DefaultDispatcher-worker-4 @call-context#15] INFO  io.ktor.test - Application started in 0.002 seconds.
+2026-12-11 11:49:23.773 [DefaultDispatcher-worker-5 @coroutine#17] INFO  io.ktor.test - Responding at http://localhost:80
+2026-12-11 11:49:23.773 [DefaultDispatcher-worker-5 @coroutine#17] INFO  io.ktor.test - Responding at https://localhost:443
+2026-12-11 11:49:23.792 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-11 11:49:23.793 [Test worker] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-11 11:49:23.794 [DefaultDispatcher-worker-3 @call-context#47] INFO  io.ktor.test - No ktor.deployment.watch patterns specified, automatic reload is not active.
+2026-12-11 11:49:23.795 [DefaultDispatcher-worker-3 @call-context#47] INFO  io.ktor.test - Application started in 0.001 seconds.
+2026-12-11 11:49:23.795 [DefaultDispatcher-worker-2 @coroutine#49] INFO  io.ktor.test - Responding at http://localhost:80
+2026-12-11 11:49:23.795 [DefaultDispatcher-worker-2 @coroutine#49] INFO  io.ktor.test - Responding at https://localhost:443
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
